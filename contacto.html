@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - SolHub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-wrapper">
+            <div class="brand">
+                <i class="fas fa-flask"></i>
+                <span class="brand-text">SolHub</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="caracteristicas.html">Características</a></li>
+                <li><a href="beneficios.html">Beneficios</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>Contáctanos</h1>
+                <p>Estamos aquí para ayudarte a transformar tu laboratorio</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Methods -->
+    <section class="contact-methods">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-method">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <a href="mailto:ventas@solhub.com" class="contact-value email-link">ventas@solhub.com</a>
+                    <span class="contact-note">Respuesta en 24 horas</span>
+                    <button class="copy-btn" onclick="copyToClipboard('ventas@solhub.com')">
+                        <i class="fas fa-copy"></i>
+                        Copiar
+                    </button>
+                </div>
+
+                <div class="contact-method">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Teléfono</h3>
+                    <a href="tel:+584121299774533" class="contact-value phone-link">0412-129974533</a>
+                    <span class="contact-note">Atención personalizada</span>
+                    <button class="copy-btn" onclick="copyToClipboard('0412-129974533')">
+                        <i class="fas fa-copy"></i>
+                        Copiar
+                    </button>
+                </div>
+
+                <div class="contact-method">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Horario</h3>
+                    <p class="contact-value">Lunes a Viernes<br>8:00 AM - 6:00 PM</p>
+                    <span class="contact-note">Zona horaria de Venezuela</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Solicita una Demo Personalizada</h2>
+                    <p>Completa el formulario y te contactaremos para agendar una demostración exclusiva</p>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombre">Nombre *</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="apellido">Apellido *</label>
+                            <input type="text" id="apellido" name="apellido" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Corporativo *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="laboratorio">Nombre del Laboratorio *</label>
+                        <input type="text" id="laboratorio" name="laboratorio" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cargo">Cargo</label>
+                            <select id="cargo" name="cargo">
+                                <option value="">Selecciona tu cargo</option>
+                                <option value="director">Director/a</option>
+                                <option value="gerente">Gerente</option>
+                                <option value="administrador">Administrador/a</option>
+                                <option value="contador">Contador/a</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="sedes">Número de Sedes</label>
+                            <select id="sedes" name="sedes">
+                                <option value="">Selecciona</option>
+                                <option value="1">1 sede</option>
+                                <option value="2-5">2-5 sedes</option>
+                                <option value="6-10">6-10 sedes</option>
+                                <option value="mas-10">Más de 10 sedes</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interes">¿Qué te interesa más de SolHub? *</label>
+                        <select id="interes" name="interes" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="control-ingresos">Control de Ingresos</option>
+                            <option value="gestion-deudas">Gestión de Deudas</option>
+                            <option value="reportes-pdf">Reportes PDF</option>
+                            <option value="conversion-monetaria">Conversión Monetaria</option>
+                            <option value="todo">Todo el sistema completo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comentarios">Comentarios Adicionales</label>
+                        <textarea id="comentarios" name="comentarios" rows="4" placeholder="Cuéntanos sobre tus necesidades específicas o preguntas..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        Solicitar Demo Gratuita
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/584129974533?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20SolHub" 
+       class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-flask"></i>
+                    <span>SolHub</span>
+                </div>
+                <div class="footer-info">
+                    <p>&copy; 2024 SolHub. Desarrollado por <strong>Solware</strong></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/584121299774533?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20SolHub" 
+       class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
